@@ -33,4 +33,3 @@ Output:
  My name is Sanket
 ~~~
 
-i
