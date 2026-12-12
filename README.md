@@ -32,5 +32,3 @@ Output:
 ~~~
  My name is Sanket
 ~~~
-
-  kisan 
